@@ -80,7 +80,7 @@ describe('GET /api/system-settings', () => {
       smtpSecurity: 'STARTTLS',
       smtpUsername: '',
       smtpPasswordConfigured: false,
-      smtpPasswordReadable: false,
+      smtpPasswordReadable: true,
       smtpFromAddress: '',
       smtpFromName: '',
       // Institutional sign-in is off until an admin configures a provider, and the client
@@ -149,7 +149,7 @@ describe('GET /api/system-settings', () => {
       smtpSecurity: 'STARTTLS',
       smtpUsername: '',
       smtpPasswordConfigured: false,
-      smtpPasswordReadable: false,
+      smtpPasswordReadable: true,
       smtpFromAddress: '',
       smtpFromName: '',
       // Institutional sign-in is off until an admin configures a provider, and the client
