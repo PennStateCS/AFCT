@@ -186,7 +186,7 @@ export const GET = withAdminAuth(
       oidcClientId: settings?.oidcClientId ?? '',
       // Whether the stored mail password can be decrypted here, not merely that one is stored:
       // a rotated encryption key leaves mail switched on and unable to send.
-      smtpPasswordReadable: storedSecretReadable(settings?.smtpPassword ?? null),
+      smtpPasswordReadable: !settings?.smtpPassword || storedSecretReadable(settings.smtpPassword),
       oidcClientSecretConfigured: Boolean(settings?.oidcClientSecret),
       /**
        * Whether the stored secret can actually be read, which is not the same as one being

@@ -401,7 +401,7 @@ export default function SystemSettingsClient() {
         : smtpPassword !== '' || smtpPasswordConfigured;
       setSmtpPasswordConfigured(smtpPasswordNowStored);
       setSmtpPasswordReadable(
-        smtpPasswordClear ? false : smtpPassword !== '' ? true : smtpPasswordReadable,
+        smtpPasswordClear ? true : smtpPassword !== '' ? true : smtpPasswordReadable,
       );
       setOidcClientSecret('');
       setOidcClientSecretClear(false);
@@ -458,7 +458,7 @@ export default function SystemSettingsClient() {
               // A password that was just set is now stored; a cleared one is not.
               smtpPasswordConfigured: smtpPasswordNowStored,
               smtpPasswordReadable: smtpPasswordClear
-                ? false
+                ? true
                 : smtpPassword !== '' || smtpPasswordReadable,
               hcaptchaSecretConfigured: hcaptchaSecretClear
                 ? false
